@@ -10,6 +10,8 @@ from telebot import types
 
 bot = AsyncTeleBot(os.environ["himijavk_Telegram_Token"])
 
+app = FastAPI() 
+
 # ---------- ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ ----------
 
 def main_menu_keyboard():
@@ -244,4 +246,5 @@ async def main():
 
 
 if __name__ == "__main__":
+
     asyncio.run(main())
